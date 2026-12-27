@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "description": "Roteador de modelos de chat com opções gratuitas marcadas pelo provedor e sujeitas a limites.",
+      "kind": "openrouter",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "models": [
+        "openrouter/free",
+        "google/gemma-4-26b-a4b-it:free",
+        "google/gemma-4-31b-it:free",
+        "z-ai/glm-5.3:free",
+        "nvidia/nemotron-3-ultra-550b-a55b:free"
+      ],
+      "benefit": {
+        "type": "free-models",
+        "description": "Modelos com sufixo :free e a rota openrouter/free têm preço zero por token na API; limites de taxa, disponibilidade e ofertas podem mudar sem aviso."
+      },
+      "categories": ["chat", "texto", "openai-compatible", "multi-modelo"],
+      "keyUrl": "https://openrouter.ai/settings/keys",
+      "docsUrl": "https://openrouter.ai/docs/guides/overview/models",
+      "verifiedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://openrouter.ai/api/v1/models",
+        "https://openrouter.ai/docs/guides/overview/models"
+      ]
+    },
+    {
+      "id": "google-gemini",
+      "name": "Google Gemini API",
+      "description": "API de chat/texto do Google AI Studio com modelos Gemini e Gemma 4 no nível gratuito.",
+      "kind": "gemini",
+      "baseUrl": "https://generativelanguage.googleapis.com",
+      "models": [
+        "gemini-3.8-flash",
+        "gemini-3.5-flash-lite",
+        "gemma-4-26b-a4b-it",
+        "gemma-4-31b-it"
+      ],
+      "benefit": {
+        "type": "free-models",
+        "description": "Modelos selecionados aparecem como \"Free of charge\" no nível gratuito, com limites de taxa; no nível gratuito o conteúdo enviado pode ser usado para melhorar produtos do Google."
+      },
+      "categories": ["chat", "texto", "nativo-google", "nivel-gratuito"],
+      "keyUrl": "https://aistudio.google.com/api-keys",
+      "docsUrl": "https://ai.google.dev/gemini-api/docs/pricing",
+      "verifiedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://ai.google.dev/gemini-api/docs/pricing",
+        "https://ai.google.dev/gemini-api/docs/rate-limits"
+      ]
+    },
+    {
+      "id": "groq",
+      "name": "Groq",
+      "description": "Inferência de modelos abertos com plano gratuito para chat/texto via API compatível com OpenAI.",
+      "kind": "groq",
+      "baseUrl": "https://api.groq.com/openai/v1",
+      "models": [
+        "openai/gpt-oss-120b",
+        "openai/gpt-oss-20b",
+        "qwen/qwen3.8-27b"
+      ],
+      "benefit": {
+        "type": "free-models",
+        "description": "Free Plan de 10 req/min, 100 req/dia, 8K tokens/min e 200K tokens/dia por modelo; limites podem mudar."
+      },
+      "categories": ["chat", "texto", "openai-compatible", "modelos-abertos"],
+      "keyUrl": "https://console.groq.com/keys",
+      "docsUrl": "https://console.groq.com/docs/rate-limits",
+      "verifiedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://console.groq.com/docs/rate-limits",
+        "https://console.groq.com/docs/models"
+      ]
+    },
+    {
+      "id": "sambanova",
+      "name": "SambaNova Cloud",
+      "description": "Modelos abertos de chat/texto com Free Tier sem exigir meio de pagamento.",
+      "kind": "openai",
+      "baseUrl": "https://api.sambanova.ai/v1",
+      "models": [
+        "gpt-oss-120b",
+        "gemma-4-31B-it"
+      ],
+      "benefit": {
+        "type": "free-models",
+        "description": "Free Tier para contas sem meio de pagamento: 20 requisições/min, 20 requisições/dia e 200.000 tokens/dia por modelo."
+      },
+      "categories": ["chat", "texto", "openai-compatible", "nivel-gratuito"],
+      "keyUrl": "https://cloud.sambanova.ai/apis",
+      "docsUrl": "https://docs.sambanova.ai/docs/en/get-started/api-keys-urls",
+      "verifiedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://docs.sambanova.ai/docs/en/models/rate-limits",
+        "https://docs.sambanova.ai/docs/en/get-started/api-keys-urls"
+      ]
+    },
+    {
+      "id": "cohere-trial",
+      "name": "Cohere",
+      "description": "Chave trial gratuita para chat/texto pela API compatível com OpenAI.",
+      "kind": "openai",
+      "baseUrl": "https://api.cohere.ai/compatibility/v1",
+      "models": [
+        "command-a-plus-05-2026"
+      ],
+      "benefit": {
+        "type": "trial-credits",
+        "description": "A chave trial é gratuita e limitada a 1.000 chamadas de API por mês, com 20 requisições/min no Command A+; sujeita aos termos da Cohere."
+      },
+      "categories": ["chat", "texto", "openai-compatible", "chave-trial"],
+      "keyUrl": "https://dashboard.cohere.com/api-keys",
+      "docsUrl": "https://docs.cohere.com/docs/compatibility-api",
+      "verifiedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://docs.cohere.com/docs/rate-limits",
+        "https://docs.cohere.com/docs/compatibility-api"
+      ]
+    },
+    {
+      "id": "cerebras",
+      "name": "Cerebras Inference",
+      "description": "Inferência rápida de modelos abertos com crédito promocional de teste.",
+      "kind": "openai",
+      "baseUrl": "https://api.cerebras.ai/v1",
+      "models": [
+        "gpt-oss-120b",
+        "qwen-3.8-27b",
+        "inkling-2-small"
+      ],
+      "benefit": {
+        "type": "trial-credits",
+        "description": "Crédito promocional único de US$ 5 ao adicionar um meio de pagamento válido; expira em 30 dias após a ativação. Não há nível gratuito permanente."
+      },
+      "categories": ["chat", "texto", "openai-compatible", "credito-trial"],
+      "keyUrl": "https://cloud.cerebras.ai/",
+      "docsUrl": "https://inference-docs.cerebras.ai/quickstart",
+      "verifiedAt": "2026-12-26",
+      "sourceUrls": [
+        "https://inference-docs.cerebras.ai/support/rate-limits",
+        "https://www.cerebras.ai/pricing",
+        "https://inference-docs.cerebras.ai/models/overview"
+      ]
+    }
+  ]
+}
