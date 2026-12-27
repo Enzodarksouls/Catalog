@@ -1,27 +1,28 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "entries": [
     {
       "id": "openrouter",
       "name": "OpenRouter",
       "description": "Roteador de modelos de chat com opções gratuitas marcadas pelo provedor e sujeitas a limites.",
+      "brand": { "monogram": "OR", "color": "#111827" },
       "kind": "openrouter",
       "baseUrl": "https://openrouter.ai/api/v1",
-      "models": [
-        "openrouter/free",
-        "google/gemma-4-26b-a4b-it:free",
-        "google/gemma-4-31b-it:free",
-        "z-ai/glm-5.3:free",
-        "nvidia/nemotron-3-ultra-550b-a55b:free"
-      ],
+      "models": {
+        "chat": ["openrouter/free", "google/gemma-4-26b-a4b-it:free", "google/gemma-4-31b-it:free", "z-ai/glm-5.3:free", "nvidia/nemotron-3-ultra-550b-a55b:free"],
+        "image": [],
+        "tts": []
+      },
       "benefit": {
         "type": "free-models",
+        "headline": "Modelos gratuitos",
         "description": "Modelos com sufixo :free e a rota openrouter/free têm preço zero por token na API; limites de taxa, disponibilidade e ofertas podem mudar sem aviso."
       },
-      "categories": ["chat", "texto", "openai-compatible", "multi-modelo"],
+      "categories": ["programacao"],
+      "tags": ["OpenAI-compatible", "Modelos abertos"],
       "keyUrl": "https://openrouter.ai/settings/keys",
       "docsUrl": "https://openrouter.ai/docs/guides/overview/models",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "sourceUrls": [
         "https://openrouter.ai/api/v1/models",
         "https://openrouter.ai/docs/guides/overview/models"
@@ -30,70 +31,79 @@
     {
       "id": "google-gemini",
       "name": "Google Gemini API",
-      "description": "API de chat/texto do Google AI Studio com modelos Gemini e Gemma 4 no nível gratuito.",
+      "description": "API de chat/texto do Google AI Studio com modelos Gemini e Gemma 4 no nível gratuito, mais TTS gratuito.",
+      "brand": { "monogram": "G", "color": "#4285F4" },
       "kind": "gemini",
       "baseUrl": "https://generativelanguage.googleapis.com",
-      "models": [
-        "gemini-3.8-flash",
-        "gemini-3.5-flash-lite",
-        "gemma-4-26b-a4b-it",
-        "gemma-4-31b-it"
-      ],
+      "models": {
+        "chat": ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemma-4-26b-a4b-it", "gemma-4-31b-it"],
+        "image": [],
+        "tts": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+      },
       "benefit": {
         "type": "free-models",
-        "description": "Modelos selecionados aparecem como \"Free of charge\" no nível gratuito, com limites de taxa; no nível gratuito o conteúdo enviado pode ser usado para melhorar produtos do Google."
+        "headline": "Modelos gratuitos",
+        "description": "Modelos de chat e TTS aparecem como \"Free of charge\" no nível gratuito; no nível gratuito o conteúdo enviado pode ser usado para melhorar produtos do Google."
       },
-      "categories": ["chat", "texto", "nativo-google", "nivel-gratuito"],
+      "categories": ["programacao", "tts"],
+      "tags": ["Nativo Google", "Nível gratuito"],
       "keyUrl": "https://aistudio.google.com/api-keys",
       "docsUrl": "https://ai.google.dev/gemini-api/docs/pricing",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "sourceUrls": [
         "https://ai.google.dev/gemini-api/docs/pricing",
-        "https://ai.google.dev/gemini-api/docs/rate-limits"
+        "https://ai.google.dev/gemini-api/docs/speech-generation"
       ]
     },
     {
       "id": "groq",
       "name": "Groq",
-      "description": "Inferência de modelos abertos com plano gratuito para chat/texto via API compatível com OpenAI.",
+      "description": "Inferência de modelos abertos com plano gratuito para chat/texto e TTS via API compatível com OpenAI.",
+      "brand": { "monogram": "G", "color": "#FF7000" },
       "kind": "groq",
       "baseUrl": "https://api.groq.com/openai/v1",
-      "models": [
-        "openai/gpt-oss-120b",
-        "openai/gpt-oss-20b",
-        "qwen/qwen3.8-27b"
-      ],
+      "models": {
+        "chat": ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
+        "image": [],
+        "tts": ["canopylabs/orpheus-v1-english", "canopylabs/orpheus-arabic-saudi"]
+      },
       "benefit": {
         "type": "free-models",
-        "description": "Free Plan de 10 req/min, 100 req/dia, 8K tokens/min e 200K tokens/dia por modelo; limites podem mudar."
+        "headline": "Modelos gratuitos",
+        "description": "Free Plan de 10 req/min, 100 req/dia, 8K tokens/min e 200K tokens/dia por modelo; TTS Orpheus via POST {baseUrl}/audio/speech."
       },
-      "categories": ["chat", "texto", "openai-compatible", "modelos-abertos"],
+      "categories": ["programacao", "tts"],
+      "tags": ["OpenAI-compatible", "Gratuito"],
       "keyUrl": "https://console.groq.com/keys",
       "docsUrl": "https://console.groq.com/docs/rate-limits",
-      "verifiedAt": "2026-12-26",
+      "verifiedAt": "2026-12-27",
       "sourceUrls": [
         "https://console.groq.com/docs/rate-limits",
-        "https://console.groq.com/docs/models"
+        "https://console.groq.com/docs/text-to-speech"
       ]
     },
     {
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "description": "Modelos abertos de chat/texto com Free Tier sem exigir meio de pagamento.",
+      "brand": { "monogram": "S", "color": "#7B2CBF" },
       "kind": "openai",
       "baseUrl": "https://api.sambanova.ai/v1",
-      "models": [
-        "gpt-oss-120b",
-        "gemma-4-31B-it"
-      ],
+      "models": {
+        "chat": ["gpt-oss-120b", "gemma-4-31B-it"],
+        "image": [],
+        "tts": []
+      },
       "benefit": {
         "type": "free-models",
+        "headline": "Modelos gratuitos",
         "description": "Free Tier para contas sem meio de pagamento: 20 requisições/min, 20 requisições/dia e 200.000 tokens/dia por modelo."
       },
-      "categories": ["chat", "texto", "openai-compatible", "nivel-gratuito"],
+      "categories": ["programacao"],
+      "tags": ["OpenAI-compatible", "Nível gratuito"],
       "keyUrl": "https://cloud.sambanova.ai/apis",
-      "docsUrl": "https://docs.sambanova.ai/docs/en/get-started/api-keys-urls",
-      "verifiedAt": "2026-12-26",
+      "docsUrl": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "verifiedAt": "2026-12-27",
       "sourceUrls": [
         "https://docs.sambanova.ai/docs/en/models/rate-limits",
         "https://docs.sambanova.ai/docs/en/get-started/api-keys-urls"
@@ -103,48 +113,100 @@
       "id": "cohere-trial",
       "name": "Cohere",
       "description": "Chave trial gratuita para chat/texto pela API compatível com OpenAI.",
+      "brand": { "monogram": "C", "color": "#39594D" },
       "kind": "openai",
       "baseUrl": "https://api.cohere.ai/compatibility/v1",
-      "models": [
-        "command-a-plus-05-2026"
-      ],
+      "models": {
+        "chat": ["command-a-plus-05-2026"],
+        "image": [],
+        "tts": []
+      },
       "benefit": {
         "type": "trial-credits",
+        "headline": "1.000 chamadas/mês",
         "description": "A chave trial é gratuita e limitada a 1.000 chamadas de API por mês, com 20 requisições/min no Command A+; sujeita aos termos da Cohere."
       },
-      "categories": ["chat", "texto", "openai-compatible", "chave-trial"],
+      "categories": ["programacao"],
+      "tags": ["Chave trial"],
       "keyUrl": "https://dashboard.cohere.com/api-keys",
       "docsUrl": "https://docs.cohere.com/docs/compatibility-api",
-      "verifiedAt": "2026-12-26",
-      "sourceUrls": [
-        "https://docs.cohere.com/docs/rate-limits",
-        "https://docs.cohere.com/docs/compatibility-api"
-      ]
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": ["https://docs.cohere.com/docs/rate-limits", "https://docs.cohere.com/docs/compatibility-api"]
     },
     {
       "id": "cerebras",
       "name": "Cerebras Inference",
       "description": "Inferência rápida de modelos abertos com crédito promocional de teste.",
+      "brand": { "monogram": "C", "color": "#FF6B00" },
       "kind": "openai",
       "baseUrl": "https://api.cerebras.ai/v1",
-      "models": [
-        "gpt-oss-120b",
-        "qwen-3.8-27b",
-        "inkling-2-small"
-      ],
+      "models": {
+        "chat": ["gpt-oss-120b", "qwen-3.8-27b", "inkling-2-small"],
+        "image": [],
+        "tts": []
+      },
       "benefit": {
         "type": "trial-credits",
+        "headline": "US$ 5 de crédito",
         "description": "Crédito promocional único de US$ 5 ao adicionar um meio de pagamento válido; expira em 30 dias após a ativação. Não há nível gratuito permanente."
       },
-      "categories": ["chat", "texto", "openai-compatible", "credito-trial"],
+      "categories": ["programacao"],
+      "tags": ["Crédito trial"],
       "keyUrl": "https://cloud.cerebras.ai/",
-      "docsUrl": "https://inference-docs.cerebras.ai/quickstart",
-      "verifiedAt": "2026-12-26",
+      "docsUrl": "https://inference-docs.cerebras.ai/models/overview",
+      "verifiedAt": "2026-12-27",
       "sourceUrls": [
         "https://inference-docs.cerebras.ai/support/rate-limits",
-        "https://www.cerebras.ai/pricing",
         "https://inference-docs.cerebras.ai/models/overview"
       ]
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "description": "TTS com modelos de voz pré-construídos (Eleven v4, v4 Turbo, Flash v2.5).",
+      "brand": { "monogram": "EL", "color": "#1B1B1F" },
+      "kind": "elevenlabs",
+      "baseUrl": "https://api.elevenlabs.io",
+      "models": {
+        "chat": [],
+        "image": [],
+        "tts": ["eleven_v4", "eleven_v4_turbo", "eleven_flash_v2_5"]
+      },
+      "benefit": {
+        "type": "trial-credits",
+        "headline": "10.000 caracteres/mês",
+        "description": "Plano Free com limite mensal de 10.000 caracteres (v4/v3) e 20.000 (Turbo-class); vozes da Voice Library não podem ser usadas pela API no Free."
+      },
+      "categories": ["tts"],
+      "tags": ["TTS", "Vozes pré-construídas"],
+      "keyUrl": "https://elevenlabs.io/settings/keys",
+      "docsUrl": "https://elevenlabs.io/docs/overview/models",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": ["https://elevenlabs.io/docs/overview/models"]
+    },
+    {
+      "id": "deepgram",
+      "name": "Deepgram",
+      "description": "TTS com as vozes da API Aura (modelos de voz, não STT).",
+      "brand": { "monogram": "D", "color": "#68217A" },
+      "kind": "deepgram",
+      "baseUrl": "https://api.deepgram.com",
+      "models": {
+        "chat": [],
+        "image": [],
+        "tts": ["aura-2-thalia-en", "aura-2-andromeda-en"]
+      },
+      "benefit": {
+        "type": "trial-credits",
+        "headline": "US$ 200 de crédito",
+        "description": "US$ 200 de crédito grátis; TTS via POST https://api.deepgram.com/v1/speak?model=<voice-model>."
+      },
+      "categories": ["tts"],
+      "tags": ["TTS"],
+      "keyUrl": "https://deepgram.com/dashboard",
+      "docsUrl": "https://developers.deepgram.com/docs/tts-models",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": ["https://developers.deepgram.com/docs/tts-models"]
     }
   ]
 }
