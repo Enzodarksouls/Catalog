@@ -1,15 +1,24 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "entries": [
     {
       "id": "openrouter",
       "name": "OpenRouter",
       "description": "Roteador de modelos de chat com opções gratuitas marcadas pelo provedor e sujeitas a limites.",
-      "brand": { "monogram": "OR", "color": "#111827" },
+      "brand": {
+        "monogram": "OR",
+        "color": "#111827"
+      },
       "kind": "openrouter",
       "baseUrl": "https://openrouter.ai/api/v1",
       "models": {
-        "chat": ["openrouter/free", "google/gemma-4-26b-a4b-it:free", "google/gemma-4-31b-it:free", "z-ai/glm-5.3:free", "nvidia/nemotron-3-ultra-550b-a55b:free"],
+        "chat": [
+          "openrouter/free",
+          "google/gemma-4-26b-a4b-it:free",
+          "google/gemma-4-31b-it:free",
+          "z-ai/glm-5.3:free",
+          "nvidia/nemotron-3-ultra-550b-a55b:free"
+        ],
         "image": [],
         "tts": []
       },
@@ -18,8 +27,13 @@
         "headline": "Modelos gratuitos",
         "description": "Modelos com sufixo :free e a rota openrouter/free têm preço zero por token na API; limites de taxa, disponibilidade e ofertas podem mudar sem aviso."
       },
-      "categories": ["programacao"],
-      "tags": ["OpenAI-compatible", "Modelos abertos"],
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Modelos abertos"
+      ],
       "keyUrl": "https://openrouter.ai/settings/keys",
       "docsUrl": "https://openrouter.ai/docs/guides/overview/models",
       "verifiedAt": "2026-12-27",
@@ -32,21 +46,43 @@
       "id": "google-gemini",
       "name": "Google Gemini API",
       "description": "API de chat/texto do Google AI Studio com modelos Gemini e Gemma 4 no nível gratuito, mais TTS gratuito.",
-      "brand": { "monogram": "G", "color": "#4285F4" },
+      "brand": {
+        "monogram": "G",
+        "color": "#4285F4"
+      },
       "kind": "gemini",
       "baseUrl": "https://generativelanguage.googleapis.com",
       "models": {
-        "chat": ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemma-4-26b-a4b-it", "gemma-4-31b-it"],
-        "image": [],
-        "tts": ["gemini-3.8-flash-tts", "gemini-3.8-flash-lite-tts"]
+        "chat": [
+          "gemini-3.8-flash",
+          "gemini-3.5-flash-lite",
+          "gemma-4-26b-a4b-it",
+          "gemma-4-31b-it"
+        ],
+        "image": [
+          "gemini-3.1-flash-image",
+          "gemini-3.1-flash-lite-image",
+          "gemini-3-pro-image"
+        ],
+        "tts": [
+          "gemini-3.8-flash-tts",
+          "gemini-3.8-flash-lite-tts"
+        ]
       },
       "benefit": {
         "type": "free-models",
         "headline": "Modelos gratuitos",
-        "description": "Modelos de chat e TTS aparecem como \"Free of charge\" no nível gratuito; no nível gratuito o conteúdo enviado pode ser usado para melhorar produtos do Google."
+        "description": "Modelos de chat e TTS aparecem como \"Free of charge\" no nível gratuito; modelos de imagem são pagos e ficam fora da oferta gratuita."
       },
-      "categories": ["programacao", "tts"],
-      "tags": ["Nativo Google", "Nível gratuito"],
+      "categories": [
+        "programacao",
+        "imagens",
+        "tts"
+      ],
+      "tags": [
+        "Nativo Google",
+        "Nível gratuito"
+      ],
       "keyUrl": "https://aistudio.google.com/api-keys",
       "docsUrl": "https://ai.google.dev/gemini-api/docs/pricing",
       "verifiedAt": "2026-12-27",
@@ -59,21 +95,37 @@
       "id": "groq",
       "name": "Groq",
       "description": "Inferência de modelos abertos com plano gratuito para chat/texto e TTS via API compatível com OpenAI.",
-      "brand": { "monogram": "G", "color": "#FF7000" },
+      "brand": {
+        "monogram": "G",
+        "color": "#FF7000"
+      },
       "kind": "groq",
       "baseUrl": "https://api.groq.com/openai/v1",
       "models": {
-        "chat": ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "qwen/qwen3.8-27b"],
+        "chat": [
+          "openai/gpt-oss-120b",
+          "openai/gpt-oss-20b",
+          "qwen/qwen3.8-27b"
+        ],
         "image": [],
-        "tts": ["canopylabs/orpheus-v1-english", "canopylabs/orpheus-arabic-saudi"]
+        "tts": [
+          "canopylabs/orpheus-v1-english",
+          "canopylabs/orpheus-arabic-saudi"
+        ]
       },
       "benefit": {
         "type": "free-models",
         "headline": "Modelos gratuitos",
         "description": "Free Plan de 10 req/min, 100 req/dia, 8K tokens/min e 200K tokens/dia por modelo; TTS Orpheus via POST {baseUrl}/audio/speech."
       },
-      "categories": ["programacao", "tts"],
-      "tags": ["OpenAI-compatible", "Gratuito"],
+      "categories": [
+        "programacao",
+        "tts"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Gratuito"
+      ],
       "keyUrl": "https://console.groq.com/keys",
       "docsUrl": "https://console.groq.com/docs/rate-limits",
       "verifiedAt": "2026-12-27",
@@ -86,11 +138,17 @@
       "id": "sambanova",
       "name": "SambaNova Cloud",
       "description": "Modelos abertos de chat/texto com Free Tier sem exigir meio de pagamento.",
-      "brand": { "monogram": "S", "color": "#7B2CBF" },
+      "brand": {
+        "monogram": "S",
+        "color": "#7B2CBF"
+      },
       "kind": "openai",
       "baseUrl": "https://api.sambanova.ai/v1",
       "models": {
-        "chat": ["gpt-oss-120b", "gemma-4-31B-it"],
+        "chat": [
+          "gpt-oss-120b",
+          "gemma-4-31B-it"
+        ],
         "image": [],
         "tts": []
       },
@@ -99,8 +157,13 @@
         "headline": "Modelos gratuitos",
         "description": "Free Tier para contas sem meio de pagamento: 20 requisições/min, 20 requisições/dia e 200.000 tokens/dia por modelo."
       },
-      "categories": ["programacao"],
-      "tags": ["OpenAI-compatible", "Nível gratuito"],
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Nível gratuito"
+      ],
       "keyUrl": "https://cloud.sambanova.ai/apis",
       "docsUrl": "https://docs.sambanova.ai/docs/en/models/rate-limits",
       "verifiedAt": "2026-12-27",
@@ -113,11 +176,16 @@
       "id": "cohere-trial",
       "name": "Cohere",
       "description": "Chave trial gratuita para chat/texto pela API compatível com OpenAI.",
-      "brand": { "monogram": "C", "color": "#39594D" },
+      "brand": {
+        "monogram": "C",
+        "color": "#39594D"
+      },
       "kind": "openai",
       "baseUrl": "https://api.cohere.ai/compatibility/v1",
       "models": {
-        "chat": ["command-a-plus-05-2026"],
+        "chat": [
+          "command-a-plus-05-2026"
+        ],
         "image": [],
         "tts": []
       },
@@ -126,22 +194,36 @@
         "headline": "1.000 chamadas/mês",
         "description": "A chave trial é gratuita e limitada a 1.000 chamadas de API por mês, com 20 requisições/min no Command A+; sujeita aos termos da Cohere."
       },
-      "categories": ["programacao"],
-      "tags": ["Chave trial"],
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "Chave trial"
+      ],
       "keyUrl": "https://dashboard.cohere.com/api-keys",
       "docsUrl": "https://docs.cohere.com/docs/compatibility-api",
       "verifiedAt": "2026-12-27",
-      "sourceUrls": ["https://docs.cohere.com/docs/rate-limits", "https://docs.cohere.com/docs/compatibility-api"]
+      "sourceUrls": [
+        "https://docs.cohere.com/docs/rate-limits",
+        "https://docs.cohere.com/docs/compatibility-api"
+      ]
     },
     {
       "id": "cerebras",
       "name": "Cerebras Inference",
       "description": "Inferência rápida de modelos abertos com crédito promocional de teste.",
-      "brand": { "monogram": "C", "color": "#FF6B00" },
+      "brand": {
+        "monogram": "C",
+        "color": "#FF6B00"
+      },
       "kind": "openai",
       "baseUrl": "https://api.cerebras.ai/v1",
       "models": {
-        "chat": ["gpt-oss-120b", "qwen-3.8-27b", "inkling-2-small"],
+        "chat": [
+          "gpt-oss-120b",
+          "qwen-3.8-27b",
+          "inkling-2-small"
+        ],
         "image": [],
         "tts": []
       },
@@ -150,8 +232,12 @@
         "headline": "US$ 5 de crédito",
         "description": "Crédito promocional único de US$ 5 ao adicionar um meio de pagamento válido; expira em 30 dias após a ativação. Não há nível gratuito permanente."
       },
-      "categories": ["programacao"],
-      "tags": ["Crédito trial"],
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "Crédito trial"
+      ],
       "keyUrl": "https://cloud.cerebras.ai/",
       "docsUrl": "https://inference-docs.cerebras.ai/models/overview",
       "verifiedAt": "2026-12-27",
@@ -164,49 +250,674 @@
       "id": "elevenlabs",
       "name": "ElevenLabs",
       "description": "TTS com modelos de voz pré-construídos (Eleven v4, v4 Turbo, Flash v2.5).",
-      "brand": { "monogram": "EL", "color": "#1B1B1F" },
+      "brand": {
+        "monogram": "EL",
+        "color": "#1B1B1F"
+      },
       "kind": "elevenlabs",
       "baseUrl": "https://api.elevenlabs.io",
       "models": {
         "chat": [],
         "image": [],
-        "tts": ["eleven_v4", "eleven_v4_turbo", "eleven_flash_v2_5"]
+        "tts": [
+          "eleven_v4",
+          "eleven_v4_turbo",
+          "eleven_flash_v2_5"
+        ]
       },
       "benefit": {
         "type": "trial-credits",
         "headline": "10.000 caracteres/mês",
         "description": "Plano Free com limite mensal de 10.000 caracteres (v4/v3) e 20.000 (Turbo-class); vozes da Voice Library não podem ser usadas pela API no Free."
       },
-      "categories": ["tts"],
-      "tags": ["TTS", "Vozes pré-construídas"],
+      "categories": [
+        "tts"
+      ],
+      "tags": [
+        "TTS",
+        "Vozes pré-construídas"
+      ],
       "keyUrl": "https://elevenlabs.io/settings/keys",
       "docsUrl": "https://elevenlabs.io/docs/overview/models",
       "verifiedAt": "2026-12-27",
-      "sourceUrls": ["https://elevenlabs.io/docs/overview/models"]
+      "sourceUrls": [
+        "https://elevenlabs.io/docs/overview/models"
+      ]
     },
     {
       "id": "deepgram",
       "name": "Deepgram",
       "description": "TTS com as vozes da API Aura (modelos de voz, não STT).",
-      "brand": { "monogram": "D", "color": "#68217A" },
+      "brand": {
+        "monogram": "D",
+        "color": "#68217A"
+      },
       "kind": "deepgram",
       "baseUrl": "https://api.deepgram.com",
       "models": {
         "chat": [],
         "image": [],
-        "tts": ["aura-2-thalia-en", "aura-2-andromeda-en"]
+        "tts": [
+          "aura-2-thalia-en",
+          "aura-2-andromeda-en"
+        ]
       },
       "benefit": {
         "type": "trial-credits",
         "headline": "US$ 200 de crédito",
         "description": "US$ 200 de crédito grátis; TTS via POST https://api.deepgram.com/v1/speak?model=<voice-model>."
       },
-      "categories": ["tts"],
-      "tags": ["TTS"],
+      "categories": [
+        "tts"
+      ],
+      "tags": [
+        "TTS"
+      ],
       "keyUrl": "https://deepgram.com/dashboard",
       "docsUrl": "https://developers.deepgram.com/docs/tts-models",
       "verifiedAt": "2026-12-27",
-      "sourceUrls": ["https://developers.deepgram.com/docs/tts-models"]
+      "sourceUrls": [
+        "https://developers.deepgram.com/docs/tts-models"
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI API",
+      "description": "API paga de chat; sem nível gratuito; requer créditos ou plano pago. Preços por uso conforme a página de preços.",
+      "brand": {
+        "monogram": "OPE",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.openai.com/v1",
+      "models": {
+        "chat": [
+          "gpt-5.5",
+          "gpt-5.4-mini",
+          "gpt-5.4"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat; sem nível gratuito; requer créditos ou plano pago. Preços por uso conforme a página de preços."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://platform.openai.com/api-keys",
+      "docsUrl": "https://platform.openai.com/docs/pricing",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://platform.openai.com/docs/pricing",
+        "https://platform.openai.com/docs/models"
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic API",
+      "description": "API paga de chat via Messages; sem nível gratuito; requer assinatura.",
+      "brand": {
+        "monogram": "ANT",
+        "color": "#111827"
+      },
+      "kind": "anthropic",
+      "baseUrl": "https://api.anthropic.com",
+      "models": {
+        "chat": [
+          "claude-opus-5.6",
+          "claude-sonnet-5.6",
+          "claude-haiku-5.5"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via Messages; sem nível gratuito; requer assinatura."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "API Anthropic",
+        "Pago"
+      ],
+      "keyUrl": "https://console.anthropic.com/settings/keys",
+      "docsUrl": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ]
+    },
+    {
+      "id": "xai",
+      "name": "xAI",
+      "description": "API paga de chat via API compatível com OpenAI; sem nível gratuito.",
+      "brand": {
+        "monogram": "XAI",
+        "color": "#111827"
+      },
+      "kind": "xai",
+      "baseUrl": "https://api.x.ai/v1",
+      "models": {
+        "chat": [
+          "grok-4.7",
+          "grok-4.6",
+          "grok-4.5"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via API compatível com OpenAI; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://console.x.ai/settings/keys",
+      "docsUrl": "https://docs.x.ai",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.x.ai"
+      ]
+    },
+    {
+      "id": "mistral",
+      "name": "Mistral AI",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "MIS",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.mistral.ai/v1",
+      "models": {
+        "chat": [
+          "mistral-large-4-0",
+          "mistral-medium-3-5",
+          "mistral-nemo"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://console.mistral.ai/keys",
+      "docsUrl": "https://docs.mistral.ai",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.mistral.ai/models"
+      ]
+    },
+    {
+      "id": "perplexity",
+      "name": "Perplexity",
+      "description": "API paga de chat; sem nível gratuito; requer créditos.",
+      "brand": {
+        "monogram": "PER",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.perplexity.ai",
+      "models": {
+        "chat": [
+          "sonar",
+          "sonar-pro",
+          "sonar-reasoning-pro"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat; sem nível gratuito; requer créditos."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://www.perplexity.ai/settings/keys",
+      "docsUrl": "https://docs.perplexity.ai",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.perplexity.ai/models"
+      ]
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "description": "API paga de chat e imagem via OpenAI-compatible; sem crédito gratuito.",
+      "brand": {
+        "monogram": "TOG",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.together.xyz/v1",
+      "models": {
+        "chat": [
+          "meta-llama/llama-4-maverick",
+          "meta-llama/llama-4-scout"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat e imagem via OpenAI-compatible; sem crédito gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://api.together.xyz/settings/keys",
+      "docsUrl": "https://docs.together.xyz",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.together.xyz/models"
+      ]
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "MIN",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.minimax.io/v1",
+      "models": {
+        "chat": [
+          "minimax-m4",
+          "minimax-m2.7",
+          "minimax-m3"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://www.minimax.io/console",
+      "docsUrl": "https://www.minimax.io/docs",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://www.minimax.io/docs/models"
+      ]
+    },
+    {
+      "id": "moonshot",
+      "name": "Moonshot AI",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "MOO",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.moonshot.ai/v1",
+      "models": {
+        "chat": [
+          "moonshotai/kimi-k3",
+          "moonshotai/kimi-k2.7-code"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://www.moonshot.ai/settings/keys",
+      "docsUrl": "https://www.moonshot.ai/docs",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://www.moonshot.ai/docs/models"
+      ]
+    },
+    {
+      "id": "zai",
+      "name": "Z.ai",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "ZAI",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.z.ai/api/paas/v4",
+      "models": {
+        "chat": [
+          "z-ai/glm-5.3",
+          "z-ai/glm-5.2"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://openplatform.z.ai/console",
+      "docsUrl": "https://docs.z.ai",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.z.ai/models"
+      ]
+    },
+    {
+      "id": "upstage",
+      "name": "Upstage",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "UPS",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.upstage.ai/v1",
+      "models": {
+        "chat": [
+          "upstage/solar-pro"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://upstage.ai/settings/keys",
+      "docsUrl": "https://docs.upstage.ai",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.upstage.ai/models"
+      ]
+    },
+    {
+      "id": "alibaba-qwen",
+      "name": "Alibaba Cloud Model Studio",
+      "description": "API paga de chat via modo compatível com OpenAI; sem nível gratuito.",
+      "brand": {
+        "monogram": "ALI",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://dashscope-intl.aliyuncs.com/compatible-mode/v1",
+      "models": {
+        "chat": [
+          "qwen/qwen3.8-27b",
+          "qwen/qwen3.8-flash"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via modo compatível com OpenAI; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://bailian.console.aliyun.com",
+      "docsUrl": "https://www.alibabacloud.com/zh/model-studio",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://www.alibabacloud.com/zh/model-studio"
+      ]
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Inference",
+      "description": "Rota de modelos via OpenAI-compatible; cobrança conforme o uso da rota.",
+      "brand": {
+        "monogram": "HUG",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://router.huggingface.co/v1",
+      "models": {
+        "chat": [
+          "google/gemini-3.8-flash",
+          "meta-llama/llama-4-maverick"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "Rota de modelos via OpenAI-compatible; cobrança conforme o uso da rota."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Rota"
+      ],
+      "keyUrl": "https://huggingface.co/settings/tokens",
+      "docsUrl": "https://huggingface.co/docs",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://huggingface.co/docs/api"
+      ]
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "description": "API paga via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "DEE",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.deepinfra.com/v1/openai",
+      "models": {
+        "chat": [
+          "google/gemma-4-26B-A4B-it",
+          "z-ai/GLM-5.3-Flash",
+          "Qwen/Qwen3.8-Flash"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://deepinfra.io/dashboard",
+      "docsUrl": "https://deepinfra.io/docs",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://deepinfra.io/docs/models"
+      ]
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA NIM",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "NVI",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "models": {
+        "chat": [
+          "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://build.nvidia.com",
+      "docsUrl": "https://docs.nvidia.com",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://docs.nvidia.com/models"
+      ]
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "description": "API paga de chat via OpenAI-compatible; sem nível gratuito.",
+      "brand": {
+        "monogram": "INF",
+        "color": "#111827"
+      },
+      "kind": "openai",
+      "baseUrl": "https://api.inference.net/v1",
+      "models": {
+        "chat": [
+          "ergo-1.0",
+          "claude-opus-5.6",
+          "deepseek-v4-pro"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via OpenAI-compatible; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://inference.net/keys",
+      "docsUrl": "https://inference.net/docs",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://inference.net/docs"
+      ]
+    },
+    {
+      "id": "deepseek",
+      "name": "DeepSeek",
+      "description": "API paga de chat via DeepSeek API; sem nível gratuito.",
+      "brand": {
+        "monogram": "DEE",
+        "color": "#111827"
+      },
+      "kind": "deepseek",
+      "baseUrl": "https://api.deepseek.com",
+      "models": {
+        "chat": [
+          "deepseek/deepseek-v4-pro",
+          "deepseek/deepseek-v4-flash"
+        ],
+        "image": [],
+        "tts": []
+      },
+      "benefit": {
+        "type": "paid",
+        "headline": "Pago por uso",
+        "description": "API paga de chat via DeepSeek API; sem nível gratuito."
+      },
+      "categories": [
+        "programacao"
+      ],
+      "tags": [
+        "OpenAI-compatible",
+        "Pago"
+      ],
+      "keyUrl": "https://console.deepseek.com/api_keys",
+      "docsUrl": "https://api-docs.deepseek.com",
+      "verifiedAt": "2026-12-27",
+      "sourceUrls": [
+        "https://api-docs.deepseek.com/quick_start/pricing"
+      ]
     }
   ]
 }

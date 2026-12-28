@@ -10,7 +10,7 @@ O catálogo é editorial: ofertas, limites e disponibilidade podem mudar sem
 aviso e não há garantia de gratuidade permanente. O feed não contém chaves,
 não faz scraping, não exige login e não coleta telemetria.
 
-## Formato (`schemaVersion: 2`)
+## Formato (`schemaVersion: 3`)
 
 O arquivo tem exatamente as chaves `schemaVersion` e `entries`. Cada
 entrada tem exatamente:
@@ -24,7 +24,7 @@ entrada tem exatamente:
 | `kind` | Adaptador do RDG: `openai`, `anthropic`, `gemini`, `ollama`, `openrouter`, `groq`, `deepseek`, `xai`, `elevenlabs` ou `deepgram`. |
 | `baseUrl` | URL base HTTPS da API. |
 | `models` | Objeto com `chat`, `image` e `tts` (cada lista de IDs). Pelo menos uma lista não vazia; chaves fora dessas três são rejeitadas. |
-| `benefit.type` | `free-models` (modelos sem cobrança) ou `trial-credits` (crédito/chave de teste limitada). |
+| `benefit.type` | `free-models` (modelos sem cobrança), `trial-credits` (crédito/chave de teste limitada) ou `paid` (pagos por uso, sem nível gratuito). |
 | `benefit.headline` | Texto curto usado no badge de valor (ex.: `Modelos gratuitos`). |
 | `benefit.description` | Condições, limites e ressalvas do benefício. |
 | `categories` | Apenas `programacao`, `imagens` e `tts`; sem repetições; a primeira é a categoria principal. Cada categoria exige o modelo correspondente e todo modelo presente exige sua categoria. |
@@ -34,12 +34,13 @@ entrada tem exatamente:
 | `verifiedAt` | Data real no formato `YYYY-MM-DD`. |
 | `sourceUrls` | Fontes oficiais em HTTPS que sustentam a oferta. |
 
-Qualquer feed com campo extra (inclusive segredos), URL fora de HTTPS, adaptador desconhecido, ID duplicado, lista vazia ou data inválida é rejeitado integralmente pelo validador. O schema v1 é rejeitado.
+Qualquer feed com campo extra (inclusive segredos), URL fora de HTTPS, adaptador desconhecido, ID duplicado, lista vazia ou data inválida é rejeitado integralmente pelo validador. O schema v1 e v2 são rejeitados.
 
-Modelos gratuitos e ofertas de teste são classificados separadamente:
+Modelos gratuitos, ofertas de teste e pagos são classificados separadamente:
 
 - `free-models`: o provedor oferece modelos sem cobrança (com limites de taxa e condições).
 - `trial-credits`: o acesso gratuito depende de crédito promocional ou chave trial com limite de uso.
+- `paid`: o provedor cobra por uso (pagos) e não oferece nível gratuito.
 
 ## Ofertas atuais
 
